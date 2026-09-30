@@ -1,0 +1,33 @@
+[project]
+name = "mt5-macos-port"
+version = "0.1.0"
+description = "Use the MetaTrader5 Python API on macOS against MT5 running under Wine"
+readme = "README.md"
+authors = [
+    { name = "AnalyticAce", email = "dossehdosseh14@gmail.com" }
+]
+requires-python = ">=3.12"
+# "Private :: Do Not Upload" makes PyPI reject any upload of this package.
+classifiers = [
+    "Private :: Do Not Upload",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "numpy>=2",
+]
+
+[project.urls]
+Repository = "https://github.com/AnalyticAce/mt5-macos-port"
+
+[project.scripts]
+mt5-macos-port = "mt5_macos_port:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
